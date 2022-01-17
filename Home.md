@@ -61,6 +61,10 @@ Go to ‘Modules and Services’ > ‘Modules And Services’ and click on “Ad
 
 ![enter_credentials](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_setup_altapay_credentials.png)
 
+3. To synchronize the terminals with the gateway, click on the "Synchronize" button. This will fetch the latest terminals from the gateway and will automatically configure based on the store country.
+
+![enter_credentials](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/sync_terminals.png)
+
 4. Now, set up the terminals. At the bottom of the module configuration page, you will find a list of “Terminals”. There is a plus sign which you would need to click, to add a new terminal.
 
 ![set_up_terminals](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_terminal_configuration.jpg)
