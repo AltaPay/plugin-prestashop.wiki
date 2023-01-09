@@ -82,7 +82,6 @@ Go to ‘Modules and Services’ > ‘Modules And Services’ and click on “Ad
 ![process_transactions](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_credit_card_payment_page.jpg)
 
 
-
 # Reconcile Orders
 In order to reconcile payments please follow the steps below:
 
@@ -93,6 +92,14 @@ In order to reconcile payments please follow the steps below:
 
    ![prestashop_order_view](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/OrderReconciliation/prestashop_order_view.jpg)
 
+Or export the order data to CSV from PrestaShop **SQL Manager** by clicking export button next to the **SQL query Name** `AltaPay Order Reconciliation`.
+   
+   ![prestashop_sql_manager](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/OrderReconciliation/prestashop_sql_manager.jpg)
+   
+   ![prestashop_sql_manager_order_export](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/OrderReconciliation/prestashop_sql_manager_order_export.png)
+
+
+
 5. Navigate to AltaPay Gateway dashboard
 6. Click on **FUNDING FILES** under **FINANCES** menu
 7. Download the CSV file
@@ -102,7 +109,6 @@ In order to reconcile payments please follow the steps below:
 **Sample AltaPay Gateway CSV:**
 
 ![funding_list_csv](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/OrderReconciliation/funding_list_csv.png)
-
 
 
 # Troubleshooting
@@ -134,5 +140,3 @@ From Admin Dashboard navigate to **"Advanced Parameters > Logs"**
 **For Nginx** it would be **/var/log/nginx/error.log** 
 
 **_Note: Your path may vary from the mentioned above._**
-
-
