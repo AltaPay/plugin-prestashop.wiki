@@ -88,7 +88,7 @@ Go to ‘Modules and Services’ > ‘Modules And Services’ and click on “Ad
    >
    > Apple Pay functionality is supported with Prestashop 1.7 and above.
 
-   ![terminal_config](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_configure_altapay_terminal_detail.png)
+   ![terminal_config](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_configure_altapay_terminal_detail.jpg)
 
 
 
