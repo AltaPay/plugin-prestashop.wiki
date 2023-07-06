@@ -83,7 +83,9 @@ Go to ‘Modules and Services’ > ‘Modules And Services’ and click on “Ad
 
 7. In the optional field 'Custom message', you can add custom message for the customers. e.g. guidelines from Danish Forbrugerombudsmanden.
 
-8. If the terminal is for Apple Pay payments, select **Yes** from the **Is Apple Pay?** dropdown.
+8. In the optional field 'Secret', add the payment method secret as defined in the AltaPay payment gateway to enable checksum validation. To disable checksum validation leave it empty.
+
+9. If the terminal is for Apple Pay payments, select **Yes** from the **Is Apple Pay?** dropdown.
    > Note
    >
    > Apple Pay functionality is supported with Prestashop 1.7 and above.
@@ -92,7 +94,7 @@ Go to ‘Modules and Services’ > ‘Modules And Services’ and click on “Ad
 
 
 
-9. When you have set up your terminals you are ready to process transactions through AltaPay.
+10. When you have set up your terminals you are ready to process transactions through AltaPay.
 
    ![verify_terminals](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_payment_method_page.jpg)
 
