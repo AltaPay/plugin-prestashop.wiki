@@ -20,9 +20,11 @@ Installing this plug-in will enable the web shop to handle card transactions thr
 
 [Reconcile Orders](#reconcile-orders)
 
+[Styling](#styling)
+
 [Troubleshooting](#troubleshooting)
 
-# Prerequisites
+## Prerequisites
 
 Before configuring the plugin, you need the below information. These can
 be provided by AltaPay.
@@ -39,7 +41,7 @@ be provided by AltaPay.
 
 -   Gateway
 
-# Installation
+## Installation
 
 1. AltaPay only supports PrestaShop version 1.6.x
 Go to ‘Modules and Services’ > ‘Modules And Services’ and click on “Add a new module” from the top-right corner.
@@ -58,7 +60,7 @@ Go to ‘Modules and Services’ > ‘Modules And Services’ and click on “Ad
 
    ![installed_successfully](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Installation/prestashop_altapay_module_installation_confirm.png)
 
-# Configuration
+## Configuration
 
 1. Go to ‘Modules and Services’ > ‘Modules and Services’ and find the AltaPay PrestaShop module. This can be done by searching for ‘AltaPay’ or go to ‘Payment and Gateways’ and find the module. 
 2. Click on ‘Configure’ for the module. 
@@ -109,7 +111,7 @@ AltaPay plugin is compatible with the [Subscription Products | Recurring Payment
 >
 > Currently, AltaPay plugin supports recurring payments with the credit card terminal only.
 
-# Reconcile Orders
+## Reconcile Orders
 In order to reconcile payments please follow the steps below:
 
 1. Navigate to the PrestaShop **Admin** page.
@@ -138,7 +140,44 @@ Or export the order data to CSV from PrestaShop **SQL Manager** by clicking expo
 ![funding_list_csv](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/OrderReconciliation/funding_list_csv.png)
 
 
-# Troubleshooting
+## Styling
+
+- You can change/update the **Payment Form Page** by navigating to the below path:
+
+    <https://github.com/AltaPay/plugin-prestashop/blob/main/views/templates/front/payment_form17.tpl>
+
+- Use the below link to apply the **CSS** to the form page:
+
+    <https://github.com/AltaPay/plugin-prestashop/blob/main/views/css/payment.css>
+
+### Movic Theme Compatibility
+
+   If you are using the Movic theme, search the below code in the file located at `root/modules/altapay/views/templates/front/payment_form17.tpl` 
+   ```
+   {extends file=$layout}
+{block name='header'}
+  {include file='checkout/_partials/header.tpl'}
+   <link rel="stylesheet" href="{$css_dir}/theme.css" type="text/css" />
+  {assign var="cart_info_path" value="module:altapay/views/templates/front/cart_info17.tpl"}
+{/block}
+   ```
+   and replace it with below one
+   ```
+   <head>
+      {block name='head'}
+         {include file='_partials/head.tpl'}
+      {/block}
+   </head>
+
+   <header id="header">
+      {block name='header'}
+         {include file='checkout/_partials/header.tpl'}
+         {assign var="cart_info_path" value="module:altapay/views/templates/front/cart_info17.tpl"}
+      {/block}
+   </header>
+   ```
+
+## Troubleshooting
 
 **PHP Warning: Input variables exceeded 1000. To increase the limit change max_input_vars in php.ini.**
 
