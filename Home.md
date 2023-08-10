@@ -22,6 +22,10 @@ Installing this plug-in will enable the web shop to handle card transactions thr
 
 [Styling](#styling)
 
+* [Customize the checkout page](#customize-the-checkout-page)
+
+* [Movic Theme Compatibility](#movic-theme-compatibility)
+
 [Troubleshooting](#troubleshooting)
 
 ## Prerequisites
@@ -156,6 +160,8 @@ Choose one of the below options from Credit Card form style dropdown to change t
     ![altapay_cc_checkout_form.png](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_checkout_styling_form.png)
 
 - `Custom` This option can be selected to implement custom styling on the payment page. Selecting this option will remove all the styling from the payment page.
+
+### Customize the checkout page
 
 - You can change/update the **Payment Form Page** by navigating to the below path:
 
