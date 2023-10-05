@@ -21,10 +21,11 @@ Installing this plug-in will enable the web shop to handle card transactions thr
 [Reconcile Orders](#reconcile-orders)
 
 [Styling](#styling)
+*  [Customize Payment Form Page](#customize-payment-form-page)
 
-* [Customize the checkout page](#customize-the-checkout-page)
+*  [Customize Redirect Form Page](#customize-redirect-form-page)
 
-* [Movic Theme Compatibility](#movic-theme-compatibility)
+*  [CSS Customization](#css-customization)
 
 [Troubleshooting](#troubleshooting)
 
@@ -147,41 +148,47 @@ In order to reconcile payments please follow the steps below:
 
 ## Styling
 
-Choose one of the below options from Checkout form style dropdown to change the styling of payment form on the checkout page.
+### Payment Form Style Configuration
 
-![prestashop_configure_styling](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_configure_styling.png)
+   Choose one of the below options from Checkout form style dropdown to change the styling of payment form on the checkout page.
 
-- `Legacy` Choose this option if legacy form is enabled from the gateway side.
+   ![prestashop_configure_styling](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_configure_styling.png)
 
-    ![altapay_cc_legacy_form.png](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_legacy_styling_form.png)
+   - `Legacy` Choose this option if legacy form is enabled from the gateway side.
 
-- `Checkout` Select the option to show the Credit Card form in a modern look. Make sure the checkout form is enabled from the gateway side.
+      ![altapay_cc_legacy_form.png](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_legacy_styling_form.png)
 
-    ![altapay_cc_checkout_form.png](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_checkout_styling_form.png)
+   - `Checkout` Select the option to show the Credit Card form in a modern look. Make sure the checkout form is enabled from the gateway side.
 
-- `Custom` This option can be selected to implement custom styling on the payment page. Selecting this option will remove all the styling from the payment page.
+      ![altapay_cc_checkout_form.png](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_checkout_styling_form.png)
 
-### Customize the checkout page
+   - `Custom` This option can be selected to implement custom styling on the payment page. Selecting this option will remove all the styling from the payment page.
 
-- You can change/update the **Payment Form Page** by navigating to the below path:
+### Customize Payment Form Page:
 
-    <https://github.com/AltaPay/plugin-prestashop/blob/main/views/templates/front/payment_form17.tpl>
+   You can change/update the **Payment Form Page** by navigating to the below path:
 
-- Use the below link to apply the **CSS** to the form page:
+   <https://github.com/AltaPay/plugin-prestashop/blob/main/views/templates/front/payment_form17.tpl>
 
-    <https://github.com/AltaPay/plugin-prestashop/blob/main/views/css/payment.css>
+   **Note:** If you have the at_movic theme installed, the path for the payment form is as follows:
 
-### Movic Theme Compatibility
+   <https://github.com/AltaPay/plugin-prestashop/blob/main/views/templates/front/paymentform_atmovic.tpl>
 
-   If you are using the Movic theme, search the below code in the file located at `root/modules/altapay/controllers/front/callbackform.php`
+### Customize Redirect Form Page:
 
-   ```
-   $this->setTemplate('module:altapay/views/templates/front/payment_form17.tpl');
-   ```
-   and replace it with below one
-   ```
-   $this->setTemplate('module:altapay/views/templates/front/paymentform_atmovic.tpl');
-   ```
+   You can change/update the **Redirect Form Page** by navigating to the below path:
+
+   <https://github.com/AltaPay/plugin-prestashop/blob/main/views/templates/front/payment_redirect.tpl>
+
+   **Note:** If you have the at_movic theme installed, the path for the payment form is as follows:
+
+   <https://github.com/AltaPay/plugin-prestashop/blob/main/views/templates/front/paymentredirect_atmovic.tpl>
+
+### CSS Customization:
+
+   Use the below link to apply the **CSS** to the form page:
+
+   <https://github.com/AltaPay/plugin-prestashop/blob/main/views/css/payment.css>
 
 ## Troubleshooting
 
