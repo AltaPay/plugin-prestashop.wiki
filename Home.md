@@ -44,8 +44,7 @@ be provided by AltaPay.
 
 ## Installation
 
-1. AltaPay only supports PrestaShop version 1.6.x
-Go to ‘Modules and Services’ > ‘Modules And Services’ and click on “Add a new module” from the top-right corner.
+1. Go to ‘Modules and Services’ > ‘Modules And Services’ and click on “Add a new module” from the top-right corner.
 
    ![add_new_module](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Installation/prestashop_modules_services.png)
 
