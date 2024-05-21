@@ -219,7 +219,7 @@ From version 3.6.12 onwards, you will receive notification on both back office o
 
 The extension also supports the Pay by Link feature provided by default in Prestashop.
 
-In Prestashop, make sure to click on 'Send an email to the customer with the link to process the payment' and do not press 'Create Order'. The customer will receive an email with a link to select the payment method and process the payment, as shown in the screenshot below.
+In Prestashop, make sure to click on **Send an email to the customer with the link to process the payment** and do not press **Create the Order** button. The customer will receive an email with a link to select the payment method and process the payment, as shown in the screenshot below.
 
 ![sendpaymentlink1.6.x](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/PayByLink/sendpaymentlink1.6.x.png)
 
