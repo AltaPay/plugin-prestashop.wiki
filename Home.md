@@ -157,7 +157,7 @@ In order to reconcile payments please follow the steps below:
 
    Choose one of the below options from Checkout form style dropdown to change the styling of payment form on the checkout page.
 
-   ![prestashop_configure_styling](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_configure_styling.png)
+   ![prestashop_configure_styling](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_setup_altapay_credentials.png)
 
    - `Legacy` Choose this option if legacy form is enabled from the gateway side.
 
