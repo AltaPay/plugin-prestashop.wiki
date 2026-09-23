@@ -99,17 +99,19 @@ be provided by AltaPay.
 
 8. If the terminal is for Apple Pay payments, select **Yes** from the **Is Apple Pay?** dropdown.
 
+9. The Legacy Apple Pay option is checked by default. If your AltaPay gateway is running [version 20260113](https://documentation.altapay.com/Content/Ecom/Ecom%20Release%20Notes.htm) or later, uncheck this option to use the new Apple Pay integration. For older gateway versions, leave it checked to continue using the legacy Apple Pay flow
+
    ![terminal_config](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_configure_altapay_terminal_detail.jpg)
 
    > Note
    >
    > Apple Pay functionality is supported with Prestashop 1.7 and above only.
 
-9. Enter value for Apple Pay Form Label.
+10. Enter value for Apple Pay Form Label.
 
-10. Select one or more of the payment network values for Apple Pay.
+11. Select one or more of the payment network values for Apple Pay.
 
-11. When you have set up your terminals you are ready to process transactions through AltaPay.
+12. When you have set up your terminals you are ready to process transactions through AltaPay.
 
       ![verify_terminals](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_payment_method_page.png)
 
@@ -168,9 +170,12 @@ In order to reconcile payments please follow the steps below:
 
       ![altapay_cc_legacy_form.png](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_legacy_styling_form.png)
 
-   - `Checkout v2` Select this option to display the credit card form with a sleek design, showing the expiry date in two-digit month and year format, and the payment amount on the pay button.
+   - `Checkout` Select the option to show the Credit Card form in a modern look.
 
       ![altapay_cc_checkout_form.png](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_checkout_styling_form.png)
+   - `Checkout v2` Select this option to display the credit card form with a sleek design, showing the expiry date in two-digit month and year format, and the payment amount on the pay button.
+
+      ![checkout_styling_form_v2.png](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/Configuration/prestashop_checkout_styling_form.png)
 
    - `Custom` This option can be selected to implement custom styling on the payment page. Selecting this option will remove all the styling from the payment page.
 
@@ -259,7 +264,7 @@ From version 3.6.12 onwards, you will receive notification on both back office o
 
 The extension also supports the Pay by Link feature provided by default in Prestashop.
 
-In Prestashop, make sure to click on **Send an email to the customer with the link to process the payment** and do not press **Create the Order** button. The customer will receive an email with a link to select the payment method and process the payment, as shown in the screenshot below.
+In Prestashop, make sure to click on 'Send an email to the customer with the link to process the payment' and do not press 'Create Order'. The customer will receive an email with a link to select the payment method and process the payment, as shown in the screenshot below.
 
 ![sendpaymentlink1.6.x](https://github.com/AltaPay/plugin-prestashop/blob/main/Docs/PayByLink/sendpaymentlink1.6.x.png)
 
